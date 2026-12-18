@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For My Chikuuu ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #fff0f5;
+  color: #81445e;
+  text-align: center;
+}
+
+header {
+  padding: 65px 20px;
+  background: linear-gradient(135deg,#ffd6e7,#fff0f5);
+  border-radius: 0 0 40px 40px;
+}
+
+h1,h2 { color: #d65388; }
+
+h1 { font-size: 36px; }
+
+.card {
+  background: white;
+  margin: 22px auto;
+  padding: 25px;
+  max-width: 430px;
+  border-radius: 25px;
+  box-shadow: 0 5px 18px #edc7d8;
+  line-height: 1.8;
+}
+
+button {
+  background: #e879a5;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+#surprise { display: none; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.heart {
+  font-size: 28px;
+  animation: beat 1s infinite alternate;
+}
+
+@keyframes beat {
+  to { transform: scale(1.2); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="heart">🎀 💗 🎀</div>
+  <h1>Hey Chikuuu! ❤️</h1>
+  <p>A little surprise made just for you!</p>
+  <p>From your loving sister 🥹</p>
+
+  <button onclick="openSurprise()">
+    Open Your Surprise 🎁
+  </button>
+</header>
+
+<div id="surprise">
+
+<div class="card">
+  <h2>Dear Chikuuu 🫶</h2>
+  <p>
+    You are my favourite brother
+    and one of my biggest blessings.
+
+    Thank you for all the laughter,
+    memories and support.
+
+    Even when we fight, you will
+    always have a special place
+    in my heart.
+
+    I am lucky to have you.
+    Love you forever! ❤️
+  </p>
+</div>
+
+<div class="card">
+  <h2>Our Memories 📸</h2>
+  <p>Our little world of memories!</p>
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Memory 1">
+    <img src="photo2.jpg" alt="Memory 2">
+    <img src="photo3.jpg" alt="Memory 3">
+    <img src="photo4.jpg" alt="Memory 4">
+  </div>
+</div>
+
+<div class="card">
+  <h2>Happy Birthday Chikuuu! 🎂</h2>
+  <p>
+    May your life always be full
+    of happiness, success and love.
+
+    Keep smiling and shining.
+    You deserve the best! 💗
+  </p>
+</div>
+
+</div>
+
+<footer>
+  Made with endless love by your little sister 🎀
+</footer>
+
+<script>
+function openSurprise() {
+  document.getElementById("surprise").style.display = "block";
+  document.getElementById("surprise").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+</script>
+
+</body>
+</html>
